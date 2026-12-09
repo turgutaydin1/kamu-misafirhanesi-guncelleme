@@ -1,0 +1,6 @@
+{
+  "version": "2.2.0",
+  "notes": "Otomatik GitHub güncelleme altyapısı, aktif misafir ve rezervasyon düzenleme, T.C. ile eski misafir otomatik doldurma, tek tıkla yedekten geri yükleme + KVKK anahtar yedeği ve yazdırılabilir belgeler (Konaklama Fişi, Kasa Teslim Tutanağı, KBS Listesi) eklendi.",
+  "zipUrl": "https://github.com/turgutaydin1/kamu-misafirhanesi-guncelleme/raw/main/Guncelleme.zip",
+  "sha256": "e5d3f8af151b372c17630576f528e59b6aa9c374de3a7b082f97b80a95edc8c0"
+}
