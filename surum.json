@@ -1,6 +1,6 @@
 {
-  "version": "2.2.3",
-  "notes": "Tüm rezervasyonlar tek sistemde birleştirildi (eski yatak rezervasyonları otomatik taşınır), Ana Sayfa'ya 3. kart olarak Yaklaşan Rezervasyonlar eklendi, Oda Panosu'nda yaklaşan rezervasyonlar görünür hale getirildi, çıkışta rezervasyon kaydının otomatik kapanması ve güncelleme önbellek aşımı sağlandı.",
+  "version": "2.2.4",
+  "notes": "Kasa Teslim Tutanağı'na Bugün (varsayılan), Bu Ay, Tümü ve özel tarih aralığı seçimi eklendi.",
   "zipUrl": "https://github.com/turgutaydin1/kamu-misafirhanesi-guncelleme/raw/main/Guncelleme.zip",
-  "sha256": "4c300e4fe49b3ff649472b9489f09757f906e9427550265782b25d6aac5f3864"
+  "sha256": "f4dcb430c1e1a995d93439264a1806557b8dc4920ff35f5951f8aa21c9ce8b0d"
 }
