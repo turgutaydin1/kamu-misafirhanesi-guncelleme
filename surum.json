@@ -1,6 +1,6 @@
 {
-  "version": "2.2.2",
-  "notes": "Yaklaşan Rezervasyonlar listesinin tüm rezervasyonları (yatak üzerindeki eski kayıtlar dahil) göstermesi, rezervasyon tarihinden önce erken giriş yapılabilmesi ve Oda Kaydı penceresinde rezerveli yataklara doğrudan Giriş Yap / İptal butonları eklenmesi sağlandı.",
+  "version": "2.2.3",
+  "notes": "Tüm rezervasyonlar tek sistemde birleştirildi (eski yatak rezervasyonları otomatik taşınır), Ana Sayfa'ya 3. kart olarak Yaklaşan Rezervasyonlar eklendi, Oda Panosu'nda yaklaşan rezervasyonlar görünür hale getirildi, çıkışta rezervasyon kaydının otomatik kapanması ve güncelleme önbellek aşımı sağlandı.",
   "zipUrl": "https://github.com/turgutaydin1/kamu-misafirhanesi-guncelleme/raw/main/Guncelleme.zip",
-  "sha256": "8a70b95ea0d3991f4e22c52d0c29b1749b8f3f8ea8d686374df31e0875aa0c6e"
+  "sha256": "4c300e4fe49b3ff649472b9489f09757f906e9427550265782b25d6aac5f3864"
 }
