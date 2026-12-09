@@ -1,6 +1,6 @@
 {
-  "version": "2.2.1",
-  "notes": "Mevcut kurulumlarda boş kalan güncelleme adresinin varsayılan GitHub güncelleme deposuna otomatik yönlenmesi düzeltildi.",
+  "version": "2.2.2",
+  "notes": "Yaklaşan Rezervasyonlar listesinin tüm rezervasyonları (yatak üzerindeki eski kayıtlar dahil) göstermesi, rezervasyon tarihinden önce erken giriş yapılabilmesi ve Oda Kaydı penceresinde rezerveli yataklara doğrudan Giriş Yap / İptal butonları eklenmesi sağlandı.",
   "zipUrl": "https://github.com/turgutaydin1/kamu-misafirhanesi-guncelleme/raw/main/Guncelleme.zip",
-  "sha256": "3aedcc857eead1ca51decc8e1fea898707c8a093e6c2e8f00418cc89a74a787e"
+  "sha256": "8a70b95ea0d3991f4e22c52d0c29b1749b8f3f8ea8d686374df31e0875aa0c6e"
 }
