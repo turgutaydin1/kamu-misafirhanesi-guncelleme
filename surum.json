@@ -1,6 +1,6 @@
 {
-  "version": "2.2.4",
-  "notes": "Kasa Teslim Tutanağı'na Bugün (varsayılan), Bu Ay, Tümü ve özel tarih aralığı seçimi eklendi.",
+  "version": "2.2.5",
+  "notes": "Ana Sayfa kartlarında oda numarasının yanında misafirhane adı da gösterilir oldu ve alttaki tekrarlayan Yaklaşan Rezervasyonlar butonu sadeleştirildi.",
   "zipUrl": "https://github.com/turgutaydin1/kamu-misafirhanesi-guncelleme/raw/main/Guncelleme.zip",
-  "sha256": "f4dcb430c1e1a995d93439264a1806557b8dc4920ff35f5951f8aa21c9ce8b0d"
+  "sha256": "256bb2f123b48dab96ff820fabbd2158597996b2e65656b249410182412b248a"
 }
