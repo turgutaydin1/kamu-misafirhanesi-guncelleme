@@ -1,6 +1,6 @@
 {
-  "version": "2.3.0",
-  "notes": "Yeni sol sabit kenar çubuğu (gruplu menü), yeni kurumsal vektörel logo ve sadeleştirilmiş modern arayüz tasarımı eklendi.",
+  "version": "2.3.1",
+  "notes": "Orijinal üst menü ve klasik arayüz tasarımına geri dönüldü (2.2.5 özellikleri korunur).",
   "zipUrl": "https://github.com/turgutaydin1/kamu-misafirhanesi-guncelleme/raw/main/Guncelleme.zip",
-  "sha256": "d24467d181ea9a9e19ba24b043f3c4f26efeb96ff775ca7946772696fb06a2ce"
+  "sha256": "eb7826dc7acd0bfa6506d733bb92f928bd62c3dce53a3bc9e3a3c47885a0ad2b"
 }
