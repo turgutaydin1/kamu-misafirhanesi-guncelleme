@@ -1,6 +1,6 @@
 {
-  "version": "2.2.5",
-  "notes": "Ana Sayfa kartlarında oda numarasının yanında misafirhane adı da gösterilir oldu ve alttaki tekrarlayan Yaklaşan Rezervasyonlar butonu sadeleştirildi.",
+  "version": "2.3.0",
+  "notes": "Yeni sol sabit kenar çubuğu (gruplu menü), yeni kurumsal vektörel logo ve sadeleştirilmiş modern arayüz tasarımı eklendi.",
   "zipUrl": "https://github.com/turgutaydin1/kamu-misafirhanesi-guncelleme/raw/main/Guncelleme.zip",
-  "sha256": "256bb2f123b48dab96ff820fabbd2158597996b2e65656b249410182412b248a"
+  "sha256": "d24467d181ea9a9e19ba24b043f3c4f26efeb96ff775ca7946772696fb06a2ce"
 }
